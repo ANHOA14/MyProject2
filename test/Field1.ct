@@ -1,0 +1,16 @@
+testfeature test defaulttestlist;
+
+testsuite Field1 {
+	testcase testCase {
+		config {
+			testlistcomment ""
+			description ""
+			requirementids ""
+			rbenvironment "DCOMSIM"
+		}
+		sequence {
+		}
+	}
+}
+
+
